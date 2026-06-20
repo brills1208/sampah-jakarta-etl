@@ -1,6 +1,6 @@
-# SampahJakartaPID
+# Sampah Jakarta ETL
 
-SampahJakartaPID is an end-to-end data analytics and interactive dashboard application designed to monitor, analyze, and visualize waste management data across the administrative regions of DKI Jakarta, Indonesia. 
+Sampah Jakarta ETL is an end-to-end data analytics and interactive dashboard application designed to monitor, analyze, and visualize waste management data across the administrative regions of DKI Jakarta, Indonesia. 
 
 The project implements a modular ETL (Extract, Transform, Load) architecture to process raw municipal waste data (including river waste and national registry datasets) and serves it through a production-ready Streamlit web interface.
 
