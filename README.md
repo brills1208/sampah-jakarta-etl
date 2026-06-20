@@ -4,11 +4,10 @@ Sampah Jakarta ETL is an end-to-end data analytics and interactive dashboard app
 
 The project implements a modular ETL (Extract, Transform, Load) architecture to process raw municipal waste data (including river waste and national registry datasets) and serves it through a production-ready Streamlit web interface.
 
----
 
 ## Project Architecture & Directory Structure
 
-The internal structure of the `SampahJakartaPID` project is organized into modular directories separating data assets, data pipeline stages, and the frontend visualization layer:
+The internal structure of the `Sampah Jakarta ETL` project is organized into modular directories separating data assets, data pipeline stages, and the frontend visualization layer:
 
 ```text
 SampahJakartaPID/
